@@ -1,4 +1,7 @@
-网站要获的较好的访问量需要有好的曝光率，在内容为王的互联网时代，您是否为内容的创作、发布烦恼，您是否为网站流量低而烦恼，您又没有太多时间和精力做网站推广相关的重复工作。DeepFlow是基于AI的智能化SEO、GEO专家，智能生成与您公司业务相关的高质量文章，提供媒体发布矩阵，是提高内容曝光、AI搜索排名、SEO排名的工具，您GEO、SEO的得力助手。
+Get Deepflow Content是一个用于Drupal8+（9、10、11等）网站集成DeepFlow的模块，所有的Drupal8+（9、10、11等）网站都可以轻松实现从Deepflow平台获取自己需要的内容。 
+（如果需要Drupal7版本，请移步：https://github.com/changfengqj/get_deepflow_content_d7）
+
+DeepFlow是基于AI的智能化SEO、GEO专家，根据您的网站SEO、GEO需求生成与您行业相关的各类文章，通过这个模块（Get Deepflow Content），您可以轻松获取到这些文章，从而提高网站内容曝光、AI搜索排名、SEO排名等。 Deepflow地址：（https://deepflow.changfengyun.cn）
 
 一、DeepFlow是什么？
 
@@ -34,5 +37,3 @@ Get Deepflow Content 是基于Drupal10的，用于对接DeepFlow的工具，可�
 
 您如果需要DeepFlow的服务，请联系管理员 电话：13795726015 微信：changfengqj
 
-五、github 下载地址
-https://github.com/changfengqj/get_deepflow_content
